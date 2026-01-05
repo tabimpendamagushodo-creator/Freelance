@@ -1,0 +1,8 @@
+{
+  "name": "FreelanceHub Pro",
+  "description": "A high-end freelance marketplace dashboard featuring project management, real-time messaging, and an integrated FinFlex wallet for seamless financial transactions.",
+  "requestFramePermissions": [
+    "camera",
+    "microphone"
+  ]
+}
